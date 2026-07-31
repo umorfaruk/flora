@@ -254,6 +254,29 @@ p:last-child{margin-bottom:0}
 .channel p{font-size:1.02rem;margin:0;color:#e6f0f8;word-break:break-word}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
+.bank{margin:14px 0 0;display:grid;gap:14px}
+.bank>div{display:grid;gap:2px}
+.bank dt{
+  font-size:.68rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--uniform);
+}
+.bank dd{
+  margin:0;font-size:1.08rem;color:#eef5fb;line-height:1.4;
+  word-break:break-word;
+}
+.bank dd{font-family:var(--body)}
+.bank>div:nth-child(2) dd{
+  font-size:1.35rem;font-weight:700;letter-spacing:.04em;
+}
+.bank__note{
+  font-size:.9rem;color:#bcd3e6;margin:16px 0 0;
+}
+@media (min-width:560px){
+  .bank{grid-template-columns:1fr 1fr}
+  .bank>div:nth-child(3),
+  .bank>div:nth-child(4){grid-column:1 / -1}
+}
+
 /* ---------------------------------------------------------- share */
 .share__copy{
   display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;
@@ -402,27 +425,27 @@ footer p{margin:0 0 .8em}
     <p class="eyebrow">How to give</p>
     <h2>Any amount helps. Nothing is too small.</h2>
 
-    <!-- EDIT ME: DONATE — replace the placeholder text in each block below
-         with your real details, and delete any channel you are not using. -->
-
     <div class="channel">
-      <h3>Online</h3>
-      <p><a href="#">https://gofundme.com/your-campaign-link</a></p>
+      <h3>Bank transfer — the direct way to give</h3>
+      <dl class="bank">
+        <div><dt>Account name</dt><dd>Flora Aba Lino Abrama</dd></div>
+        <div><dt>Account number (USD)</dt><dd>5591353215</dd></div>
+        <div><dt>Bank</dt><dd>Kenya Commercial Bank Ltd — KCB Bank South Sudan, UN-House Branch</dd></div>
+        <div><dt>Bank address</dt><dd>P.O. Box 47, Check Point Road, UN-House, Juba, South Sudan</dd></div>
+        <div><dt>SWIFT / BIC</dt><dd>KCBLSSJB &nbsp;or&nbsp; KCBLKENX</dd></div>
+        <div><dt>Branch code</dt><dd>4569</dd></div>
+      </dl>
+      <p class="bank__note">The account is in Flora’s full legal name, Flora Aba Lino Abrama. For a transfer from outside South Sudan, your bank will ask for the SWIFT code above.</p>
     </div>
 
+    <!-- EDIT ME: DONATE — OPTIONAL. If you set up a GoFundMe or similar,
+         put the link here. Otherwise delete this whole block. -->
     <div class="channel">
-      <h3>Mobile money</h3>
-      <p>+211 000 000 000 — Name on account</p>
-    </div>
-
-    <div class="channel">
-      <h3>Bank transfer</h3>
-      <p>Bank name · Account name · Account number · SWIFT</p>
+      <h3>Prefer to give online?</h3>
+      <p><a href="#">Add your GoFundMe or card-donation link here — or remove this block</a></p>
     </div>
 
     <div class="actions">
-      <!-- EDIT ME: DONATE — same link as "Online" above -->
-      <a class="btn btn--give" href="#">Give now</a>
       <a class="btn btn--wa" id="waShare" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
     </div>
   </div>
