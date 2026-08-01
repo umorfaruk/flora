@@ -72,6 +72,17 @@ a{color:var(--deep)}
 }
 .eyebrow--dark{color:var(--rust)}
 
+/* -------------------------------------------------- language switch */
+.lang{
+  position:absolute;top:16px;right:22px;z-index:5;
+  font-family:var(--body);font-size:.78rem;font-weight:700;letter-spacing:.06em;
+}
+.lang a{
+  color:#cfe1ef;text-decoration:none;padding:5px 9px;border-radius:3px;
+  border:1px solid rgba(207,225,239,.4);
+}
+.lang a[aria-current]{background:#cfe1ef;color:var(--deep);border-color:#cfe1ef}
+
 /* ---------------------------------------------------------- hero */
 .hero{
   background:var(--deep);
@@ -315,6 +326,11 @@ footer p{margin:0 0 .8em}
 
 <!-- =========================================================== HERO -->
 <header class="hero">
+  <!-- EDIT ME: "fr/" points to the French page (index-fr.html renamed to fr/index.html) -->
+  <nav class="lang" aria-label="Language">
+    <a href="./" aria-current="page">EN</a>
+    <a href="fr/">FR</a>
+  </nav>
   <div class="wrap hero__inner">
     <div>
       <p class="eyebrow">Juba, South Sudan · organised by her colleagues</p>
@@ -440,7 +456,11 @@ footer p{margin:0 0 .8em}
 
     <!-- EDIT ME: DONATE — OPTIONAL. If you set up a GoFundMe or similar,
          put the link here. Otherwise delete this whole block. -->
-    
+    <div class="channel">
+      <h3>Prefer to give online?</h3>
+      <p><a href="#">Add your GoFundMe or card-donation link here — or remove this block</a></p>
+    </div>
+
     <div class="actions">
       <a class="btn btn--wa" id="waShare" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
     </div>

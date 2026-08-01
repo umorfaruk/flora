@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Aidez Flora et Jemis à devenir parents — Djouba, Soudan du Sud</title>
+<meta name="description" content="Flora est agente d'entretien à la Mission de l'ONU à Djouba. Après neuf ans d'attente d'un enfant, les médecins l'ont orientée, avec son mari Jemis, vers une FIV à Kampala. Le traitement coûte 10 000 USD.">
+
+<!-- ============================================================= -->
+<!--  AVANT DE PUBLIER — modifiez les 3 éléments marqués « EDIT ME » :  -->
+<!--  1. L'adresse de partage (ce bloc <meta>)                          -->
+<!--  2. Le lien de don en ligne (chercher « EDIT ME: DONATE »)         -->
+<!--  3. L'adresse e-mail de contact (chercher « EDIT ME: CONTACT »)    -->
+<!-- ============================================================= -->
+
+<!-- EDIT ME : remplacez par l'adresse réelle de la page française, par ex.
+     https://umorfaruk.github.io/flora/fr/  -->
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/flora/fr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aidez Flora et Jemis à devenir parents">
+<meta property="og:description" content="Neuf ans d'attente à Djouba. La FIV à Kampala est leur seule vraie chance — et elle coûte 10 000 USD.">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/flora/fr/flora-link-preview-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#16242e;
+  --deep:#1d4e73;
+  --deeper:#123650;
+  --uniform:#6fa0cb;
+  --plaster:#f3ede2;
+  --paper:#fffdf9;
+  --rust:#a65a34;
+  --leaf:#4c7a50;
+  --muted:#5c6b76;
+  --rule:#ddd2be;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Public Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--plaster);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:18px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--deep)}
+
+.wrap{width:min(680px,calc(100% - 44px));margin-inline:auto}
+
+.eyebrow{
+  font-family:var(--body);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.19em;
+  text-transform:uppercase;
+  color:var(--uniform);
+  margin:0;
+}
+.eyebrow--dark{color:var(--rust)}
+
+/* -------------------------------------------------- language switch */
+.lang{
+  position:absolute;top:16px;right:22px;z-index:5;
+  font-family:var(--body);font-size:.78rem;font-weight:700;
+  letter-spacing:.06em;
+}
+.lang a{
+  color:#cfe1ef;text-decoration:none;padding:5px 9px;border-radius:3px;
+  border:1px solid rgba(207,225,239,.4);
+}
+.lang a[aria-current]{background:#cfe1ef;color:var(--deep);border-color:#cfe1ef}
+
+/* ---------------------------------------------------------- hero */
+.hero{
+  background:var(--deep);
+  color:var(--paper);
+  padding:34px 0 0;
+  position:relative;
+  overflow:hidden;
+}
+.hero__inner{display:grid;gap:26px}
+.hero h1{
+  font-family:var(--display);
+  font-weight:600;
+  font-size:clamp(2.1rem,7.6vw,3.3rem);
+  line-height:1.04;
+  letter-spacing:-.015em;
+  margin:14px 0 0;
+}
+.hero p.lede{
+  font-size:1.06rem;
+  color:#cfe1ef;
+  margin:14px 0 0;
+  max-width:34em;
+}
+.hero__photo{margin-top:26px;position:relative}
+.hero__photo img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  object-position:52% 22%;
+}
+.hero__photo figcaption{
+  font-size:.8rem;
+  letter-spacing:.02em;
+  color:#a9c6dd;
+  padding:10px 0 0;
+}
+
+/* ------------------------------------------------- goal ledger */
+.ledger{background:var(--deeper);color:var(--paper);padding:22px 0}
+.ledger__grid{display:flex;flex-wrap:wrap;gap:8px 40px}
+.ledger dt{
+  font-size:.68rem;font-weight:700;letter-spacing:.19em;
+  text-transform:uppercase;color:var(--uniform);
+}
+.ledger dd{
+  margin:2px 0 0;font-family:var(--display);
+  font-size:1.5rem;font-weight:600;line-height:1.15;
+}
+
+/* ------------------------------------------------------- buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 26px;
+  font-family:var(--body);font-size:1rem;font-weight:700;letter-spacing:.01em;
+  text-decoration:none;border:2px solid transparent;border-radius:2px;cursor:pointer;
+  transition:background-color .18s ease,color .18s ease,transform .18s ease;
+}
+.btn--wa{background:var(--leaf);color:#fff}
+.btn--wa:hover{background:#3c6540}
+.btn--ghost{background:transparent;color:var(--deep);border-color:var(--deep)}
+.btn--ghost:hover{background:var(--deep);color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+
+/* -------------------------------------------------------- prose */
+.section{padding:56px 0}
+.section--paper{background:var(--paper);border-block:1px solid var(--rule)}
+h2{
+  font-family:var(--display);font-weight:600;
+  font-size:clamp(1.55rem,4.8vw,2.05rem);
+  line-height:1.16;letter-spacing:-.01em;margin:10px 0 20px;
+}
+p{margin:0 0 1.15em}
+p:last-child{margin-bottom:0}
+.pull{
+  font-family:var(--display);
+  font-size:clamp(1.3rem,4.4vw,1.6rem);
+  line-height:1.38;color:var(--deep);
+  border-left:3px solid var(--rust);padding-left:20px;margin:34px 0;
+}
+
+/* --------------------------------------------- the thread (timeline) */
+.thread{list-style:none;margin:34px 0 0;padding:0;position:relative}
+.thread::before{
+  content:"";position:absolute;left:6px;top:10px;bottom:14px;width:2px;background:var(--deep);
+}
+.thread__item{position:relative;padding:0 0 34px 40px}
+.thread__item::before{
+  content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;
+  background:var(--plaster);border:3px solid var(--deep);
+}
+.thread__item--waiting::after{
+  content:"";position:absolute;left:5px;top:22px;bottom:-2px;width:4px;
+  background:repeating-linear-gradient(to bottom,var(--plaster) 0 5px,transparent 5px 12px);
+}
+.thread__item--turn::before{
+  background:var(--rust);border-color:var(--rust);box-shadow:0 0 0 5px rgba(166,90,52,.16);
+}
+.thread__year{
+  font-family:var(--display);font-style:italic;font-size:1.15rem;color:var(--rust);
+  display:block;line-height:1;margin-bottom:2px;
+}
+.thread__item--turn .thread__year{font-style:normal;font-weight:600}
+.thread h3{
+  font-family:var(--body);font-size:1.02rem;font-weight:700;letter-spacing:.005em;margin:0 0 8px;
+}
+.thread p{font-size:.98rem;color:#3a4a55}
+
+/* ---------------------------------------------------------- costs */
+.costs{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--rule)}
+.costs li{
+  display:flex;justify-content:space-between;gap:20px;
+  padding:13px 0;border-bottom:1px solid var(--rule);font-size:.98rem;
+}
+.costs li span:last-child{color:var(--muted);text-align:right;flex-shrink:0}
+
+.note{
+  background:rgba(111,160,203,.13);border-left:3px solid var(--uniform);
+  padding:18px 20px;font-size:.94rem;margin-top:30px;
+}
+
+/* ----------------------------------------------------------- give */
+.give{background:var(--deep);color:var(--paper)}
+.give h2{color:var(--paper)}
+.give a{color:#bcd8ee}
+.channel{border-top:1px solid rgba(255,255,255,.22);padding:18px 0}
+.channel:last-of-type{border-bottom:1px solid rgba(255,255,255,.22)}
+.channel h3{
+  font-family:var(--body);font-size:.7rem;font-weight:700;
+  letter-spacing:.19em;text-transform:uppercase;color:var(--uniform);margin:0 0 6px;
+}
+.channel p{font-size:1.02rem;margin:0;color:#e6f0f8;word-break:break-word}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+.bank{margin:14px 0 0;display:grid;gap:14px}
+.bank>div{display:grid;gap:2px}
+.bank dt{
+  font-size:.68rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--uniform);
+}
+.bank dd{margin:0;font-size:1.08rem;color:#eef5fb;line-height:1.4;word-break:break-word;font-family:var(--body)}
+.bank>div:nth-child(2) dd{font-size:1.35rem;font-weight:700;letter-spacing:.04em}
+.bank__note{font-size:.9rem;color:#bcd3e6;margin:16px 0 0}
+@media (min-width:560px){
+  .bank{grid-template-columns:1fr 1fr}
+  .bank>div:nth-child(3),
+  .bank>div:nth-child(4){grid-column:1 / -1}
+}
+
+/* ---------------------------------------------------------- share */
+.share__copy{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.share__copy input{
+  flex:1 1 240px;min-width:0;font-family:var(--body);font-size:.95rem;
+  padding:14px 14px;border:1px solid var(--rule);border-radius:2px;
+  background:var(--paper);color:var(--ink);
+}
+.share__copy input:focus-visible{outline:3px solid var(--rust);outline-offset:1px}
+
+/* --------------------------------------------------------- footer */
+footer{background:var(--ink);color:#a9b8c2;padding:40px 0;font-size:.9rem}
+footer strong{color:var(--paper);font-weight:600}
+footer p{margin:0 0 .8em}
+
+@media (min-width:720px){
+  .hero{padding-top:56px}
+  .section{padding:76px 0}
+  .hero__photo img{aspect-ratio:16/9;object-position:52% 24%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================== HERO -->
+<header class="hero">
+  <!-- EDIT ME : « ../ » pointe vers la version anglaise (index.html du dossier parent) -->
+  <nav class="lang" aria-label="Langue">
+    <a href="../">EN</a>
+    <a href="./" aria-current="page">FR</a>
+  </nav>
+  <div class="wrap hero__inner">
+    <div>
+      <p class="eyebrow">Djouba, Soudan du Sud · une collecte de ses collègues</p>
+      <h1>Aidez Flora et Jemis à devenir parents</h1>
+      <p class="lede">Flora nettoie les bureaux de la Mission de l'ONU à Djouba depuis 2012. Avec son mari, elle attend un enfant depuis neuf ans. Les médecins les ont désormais orientés vers une FIV à Kampala — la seule option qui leur reste, et qu'ils ne peuvent pas financer seuls.</p>
+    </div>
+  </div>
+  <figure class="hero__photo">
+    <img src="flora-photo.jpg" alt="Flora, vêtue de son uniforme bleu d'agente d'entretien et tenant un balai-serpillière, devant un bâtiment de la Mission de l'ONU à Djouba." width="1280" height="960">
+    <div class="wrap"><figcaption>Flora à son travail à la Mission de l'ONU à Djouba, juillet 2026.</figcaption></div>
+  </figure>
+</header>
+
+<!-- ========================================================= LEDGER -->
+<section class="ledger">
+  <dl class="wrap ledger__grid">
+    <div><dt>Objectif</dt><dd>10 000 USD</dd></div>
+    <div><dt>Pour</dt><dd>Un cycle de FIV</dd></div>
+    <div><dt>Où</dt><dd>Kampala, Ouganda</dd></div>
+  </dl>
+</section>
+
+<!-- ========================================================== STORY -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark">Son histoire</p>
+    <h2>Flora a passé sa vie à payer l'avenir des autres</h2>
+
+    <p>Flora a 34 ans. Elle a quitté l'école en classe de CM1, à quatorze ans, lorsque sa famille n'a plus pu payer les frais de scolarité. Elle s'est mise à vendre de la nourriture au bord de la route pour aider sa mère, ses frères et ses sœurs, et elle a tenu bon pendant des années.</p>
+
+    <p>En 2012, elle est embauchée comme agente d'entretien à la Mission de l'ONU à Djouba. Elle y travaille encore, quatorze ans plus tard. Avec un salaire d'agente d'entretien, elle a payé les études universitaires de sa petite sœur — celle-ci a obtenu en 2024 un diplôme en santé publique.</p>
+
+    <p class="pull">Elle n'a jamais rien demandé pour elle-même. C'est la première fois.</p>
+
+    <ol class="thread">
+      <li class="thread__item">
+        <span class="thread__year">2012</span>
+        <h3>Un emploi qui change tout</h3>
+        <p>Flora rejoint la Mission de l'ONU à Djouba comme agente d'entretien — un travail stable, enfin, et le revenu qui financera plus tard les études de sa sœur.</p>
+      </li>
+
+      <li class="thread__item">
+        <span class="thread__year">2017</span>
+        <h3>Elle épouse Jemis</h3>
+        <p>Ils se marient en attendant ce que la plupart des couples attendent : que les enfants viennent. Année après année, ils ne sont pas venus.</p>
+      </li>
+
+      <li class="thread__item thread__item--waiting">
+        <span class="thread__year">2018 – 2019</span>
+        <h3>On rejette la faute sur Flora</h3>
+        <p>La belle-famille la tient pour responsable. On se moque d'elle lors des réunions de famille, on lui répète de quitter son mariage et de recommencer ailleurs. Elle reste. Discrètement, le couple commence à consulter, de clinique en clinique — y compris des spécialistes venus de l'étranger. Chaque examen aboutit au même constat.</p>
+      </li>
+
+      <li class="thread__item thread__item--turn">
+        <span class="thread__year">2020</span>
+        <h3>Jemis prend la parole</h3>
+        <p>Il dit la vérité à sa famille : la difficulté n'a jamais reposé sur Flora seule, et elle avait porté le blâme d'une chose qui ne lui revenait pas. Les accusations cessent. Sa famille lui demande pardon et la supplie de ne pas partir.</p>
+      </li>
+
+      <li class="thread__item">
+        <span class="thread__year">Juillet 2026</span>
+        <h3>Une orientation vers Kampala</h3>
+        <p>Après neuf ans et de nombreux traitements sans succès, leur médecin à Djouba les oriente vers un hôpital de fertilité en Ouganda. La FIV est désormais leur seule chance réaliste.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================= MEDICAL -->
+<section class="section section--paper">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark">Où en est le dossier médical</p>
+    <h2>L'orientation médicale</h2>
+
+    <p>Le 19 juillet 2026, un médecin obstétricien-gynécologue de la clinique Gudele Medical &amp; Surgical Home, à Djouba, a orienté Flora et Jemis vers un hôpital spécialisé en fertilité à Kampala.</p>
+
+    <p>Après échographie, imagerie et analyses de laboratoire, le couple a reçu un diagnostic d'infertilité primaire, avec des causes présentes des deux côtés. Ils ont déjà suivi plusieurs cycles d'induction de l'ovulation dans différents établissements, sans résultat. Selon leur médecin, la procréation médicalement assistée — la FIV — leur offre désormais une réelle chance.</p>
+
+    <p>Il n'existe aucun service de FIV au Soudan du Sud. Le traitement doit se faire en Ouganda.</p>
+
+    <div class="note">
+      <strong>Vous souhaitez vérifier ?</strong> La lettre d'orientation signée par la clinique de Djouba peut être communiquée en privé à toute personne qui en fait la demande. Elle n'est pas publiée ici, par respect pour la vie privée du couple. <!-- EDIT ME: CONTACT --> Écrivez à <a href="mailto:your.email@example.com">your.email@example.com</a>.
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= COSTS -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark">Le montant</p>
+    <h2>10 000 USD, et ce que cela couvre</h2>
+    <p>C'est le coût total qui leur a été indiqué pour un cycle — le traitement et tout ce qu'il faut pour se rendre sur place et revenir.</p>
+
+    <ul class="costs">
+      <li><span>Cycle de FIV à l'hôpital de Kampala</span><span>Traitement</span></li>
+      <li><span>Médicaments de fertilité et suivi</span><span>Traitement</span></li>
+      <li><span>Voyage aller-retour Djouba – Kampala</span><span>Logistique</span></li>
+      <li><span>Hébergement pendant la durée du traitement</span><span>Logistique</span></li>
+    </ul>
+
+    <p style="margin-top:26px">Pour une agente d'entretien et son mari à Djouba, ce n'est pas une somme que l'on peut économiser. Elle ne peut venir que de nombreuses personnes donnant chacune un peu.</p>
+  </div>
+</section>
+
+<!-- ========================================================== GIVE -->
+<section class="section give" id="give">
+  <div class="wrap">
+    <p class="eyebrow">Comment faire un don</p>
+    <h2>Chaque montant compte. Aucun don n'est trop petit.</h2>
+
+    <div class="channel">
+      <h3>Virement bancaire — la voie directe</h3>
+      <dl class="bank">
+        <div><dt>Titulaire du compte</dt><dd>Flora Aba Lino Abrama</dd></div>
+        <div><dt>Numéro de compte (USD)</dt><dd>5591353215</dd></div>
+        <div><dt>Banque</dt><dd>Kenya Commercial Bank Ltd — KCB Bank South Sudan, agence UN-House</dd></div>
+        <div><dt>Adresse de la banque</dt><dd>P.O. Box 47, Check Point Road, UN-House, Djouba, Soudan du Sud</dd></div>
+        <div><dt>Code SWIFT / BIC</dt><dd>KCBLSSJB &nbsp;ou&nbsp; KCBLKENX</dd></div>
+        <div><dt>Code d'agence</dt><dd>4569</dd></div>
+      </dl>
+      <p class="bank__note">Le compte est au nom légal complet de Flora, Flora Aba Lino Abrama. Pour un virement depuis l'étranger, votre banque vous demandera le code SWIFT ci-dessus.</p>
+    </div>
+
+    <!-- EDIT ME: DONATE — FACULTATIF. Si vous créez une cagnotte (GoFundMe, etc.),
+         placez le lien ici. Sinon, supprimez tout ce bloc. -->
+    <div class="channel">
+      <h3>Vous préférez donner en ligne ?</h3>
+      <p><a href="#">Ajoutez ici votre lien GoFundMe ou de don par carte — ou supprimez ce bloc</a></p>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn--wa" id="waShare" href="#" target="_blank" rel="noopener">Partager sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= SHARE -->
+<section class="section section--paper">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark">Vous ne pouvez pas donner ?</p>
+    <h2>Partager cette page vaut tout autant</h2>
+    <p>Envoyez-la à un seul groupe. C'est vraiment ainsi que la collecte aboutira.</p>
+    <div class="share__copy">
+      <input id="shareUrl" type="text" readonly aria-label="Lien vers cette page">
+      <button class="btn btn--ghost" id="copyBtn" type="button">Copier le lien</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================== FOOTER -->
+<footer>
+  <div class="wrap">
+    <p><strong>Qui organise cette collecte</strong></p>
+    <!-- EDIT ME: CONTACT -->
+    <p>Cette collecte est organisée par les collègues de Flora à la Mission de l'ONU à Djouba, avec son accord et celui de son mari. Chaque contribution est destinée directement au coût de leur traitement à Kampala.</p>
+    <p>Questions, ou pour consulter la lettre d'orientation médicale : <a href="mailto:your.email@example.com" style="color:#bcd8ee">your.email@example.com</a></p>
+    <p style="margin-top:26px;font-size:.82rem;color:#7d8d98">« Jemis » est le nom que Flora emploie pour son mari. Les noms et détails sont publiés avec l'accord du couple.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var url = window.location.href.split('#')[0];
+  var input = document.getElementById('shareUrl');
+  input.value = url;
+
+  var msg = "Flora nettoie les bureaux de la Mission de l'ONU à Djouba. Après neuf ans d'attente, elle et son mari ont été orientés vers une FIV à Kampala. Il leur faut 10 000 USD. Chaque geste compte — merci de lire leur histoire : " + url;
+  document.getElementById('waShare').href = "https://wa.me/?text=" + encodeURIComponent(msg);
+
+  var btn = document.getElementById('copyBtn');
+  btn.addEventListener('click', function(){
+    var done = function(){
+      btn.textContent = "Lien copié";
+      setTimeout(function(){ btn.textContent = "Copier le lien"; }, 2200);
+    };
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(done, function(){ input.select(); });
+    } else {
+      input.select(); document.execCommand('copy'); done();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
